@@ -1,0 +1,35 @@
+filters:
+  and:
+    - file.inFolder("Tools")
+    - file.ext == "md"
+formulas:
+  linked_title: link(file, alias)
+properties:
+  formula.linked_title:
+    displayName: 工具
+  purpose:
+    displayName: 用途
+  opt_url:
+    displayName: 项目主页
+  code_url:
+    displayName: 代码
+  model_url:
+    displayName: 模型
+views:
+  - type: table
+    name: Master
+    order:
+      - formula.linked_title
+      - purpose
+      - opt_url
+      - code_url
+      - model_url
+    sort:
+      - property: formula.linked_title
+        direction: ASC
+    columnSize:
+      formula.linked_title: 200
+      note.purpose: 398
+      note.opt_url: 250
+      note.code_url: 250
+      note.model_url: 250
