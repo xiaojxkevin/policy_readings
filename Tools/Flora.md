@@ -3,7 +3,6 @@ alias: Flora
 title: "Flora: An Open Model Suite for Scaling Robotics Data Engines"
 purpose: "Annotations: detailed captions and rewards"
 tags:
-  - tools
   - data-annotation
   - reward-model
 opt_url: https://research.nvidia.com/labs/gear/flora/

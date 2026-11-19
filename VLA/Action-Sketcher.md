@@ -5,7 +5,7 @@ year: "2026"
 arxiv_number: "2601.01618"
 tags:
   - Aug
-  - subtask
+  - CoT
 opt_url: ""
 arxiv_url: https://arxiv.org/abs/2601.01618
 code_url: https://github.com/FlagOpen/Action-Sketcher

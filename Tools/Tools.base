@@ -21,6 +21,7 @@ views:
     order:
       - formula.linked_title
       - purpose
+      - tags
       - opt_url
       - code_url
       - model_url
@@ -28,8 +29,9 @@ views:
       - property: formula.linked_title
         direction: ASC
     columnSize:
-      formula.linked_title: 200
-      note.purpose: 398
+      formula.linked_title: 146
+      note.purpose: 344
+      note.tags: 275
       note.opt_url: 250
       note.code_url: 250
       note.model_url: 250
