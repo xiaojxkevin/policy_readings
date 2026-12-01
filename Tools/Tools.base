@@ -31,7 +31,7 @@ views:
     columnSize:
       formula.linked_title: 146
       note.purpose: 344
-      note.tags: 275
+      note.tags: 296
       note.opt_url: 250
       note.code_url: 250
       note.model_url: 250

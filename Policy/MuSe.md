@@ -6,7 +6,7 @@ title: |-
 year: "2026"
 arxiv_number: "2606.30988"
 tags:
-  - new-modality
+  - force
 opt_url: https://jadenvc.github.io/multisensory-continual-learning/
 arxiv_url: https://arxiv.org/pdf/2606.30988
 code_url: ""

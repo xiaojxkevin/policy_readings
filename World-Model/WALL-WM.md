@@ -1,8 +1,6 @@
 ---
 alias: WALL-WM
-title: |-
-  WALL-WM: Carving World Action Modeling
-  at the Event Joints
+title: "WALL-WM: Carving World Action Modeling at the Event Joints"
 year: "2026"
 arxiv_number: "2606.01955"
 tags: []

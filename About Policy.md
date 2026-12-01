@@ -13,7 +13,7 @@ Focusing on **what** data to collect, **how** to better utilize them and **which
 ![[VLA/VLA.base#Master]]
 
 --- 
-## General Policy
+## General Policy (and related topics)
 ![[Policy/Policy.base#Master]]
 
 --- 
