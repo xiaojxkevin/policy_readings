@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("RSI")
+    - file.inFolder("Embodied-Agent")
     - file.ext == "md"
 formulas:
   linked_title: link(file, title)
