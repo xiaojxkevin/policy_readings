@@ -4,8 +4,8 @@ title: "Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulatio
 year: "2026"
 arxiv_number: "2610.01178"
 tags:
-  - real2sim2real
   - human-in-the-loop
+  - sim2real
 opt_url: https://www.liuisabella.com/Recova
 arxiv_url: https://arxiv.org/pdf/2610.01178
 code_url: ""

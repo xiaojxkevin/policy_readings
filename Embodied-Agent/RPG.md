@@ -4,7 +4,7 @@ title: "Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Age
 year: "2026"
 arxiv_number: "2610.02204"
 tags:
-  - real2sim2real
+  - sim2real
 opt_url: https://rpg-robot.github.io
 arxiv_url: https://arxiv.org/pdf/2610.02204
 code_url: ""
